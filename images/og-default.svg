@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f6f3ec"/>
+  <rect x="44" y="44" width="1112" height="542" fill="#fffdf9" stroke="#141413" stroke-width="3"/>
+  <line x1="44" y1="120" x2="1156" y2="120" stroke="#141413" stroke-width="2"/>
+  <text x="84" y="92" fill="#c9331a" font-family="monospace" font-size="22" font-weight="700">JICHANGX.TOP // 2027 专刊</text>
+  <text x="84" y="250" fill="#141413" font-family="serif" font-size="68" font-weight="800">机场X指南</text>
+  <text x="84" y="330" fill="#3b3936" font-family="sans-serif" font-size="30">机场推荐 · 节点排行 · 晚高峰测评 · 知识库 · 使用教程</text>
+  <text x="84" y="410" fill="#6c685f" font-family="sans-serif" font-size="22">面向普通读者的机场节点信息整理与持续核验专刊</text>
+  <line x1="84" y1="485" x2="1116" y2="485" stroke="#141413" stroke-width="1.5"/>
+  <text x="84" y="535" fill="#1c4e3a" font-family="monospace" font-size="20">https://jichangx.top/</text>
+</svg>

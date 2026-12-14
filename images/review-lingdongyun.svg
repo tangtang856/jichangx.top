@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f6f3ec"/>
+  <rect x="40" y="40" width="1120" height="550" fill="#fffdf9" stroke="#141413" stroke-width="2.5"/>
+  <rect x="40" y="40" width="1120" height="78" fill="#fffbeb"/>
+  <line x1="40" y1="118" x2="1160" y2="118" stroke="#141413" stroke-width="2"/>
+  <text x="80" y="88" fill="#78350f" font-family="monospace" font-size="21" font-weight="700">BENCHMARK #14 // 灵动云 晚高峰实测档案</text>
+  <text x="1120" y="88" text-anchor="end" fill="#141413" font-family="monospace" font-size="20" font-weight="700">SCORE 9.2 / 10</text>
+
+  <g transform="translate(80,155)" font-family="sans-serif">
+    <text x="0" y="40" fill="#141413" font-family="serif" font-size="40" font-weight="800">灵动云</text>
+    <rect x="0" y="64" width="430" height="1" fill="#141413"/>
+    <text x="0" y="108" fill="#6c685f" font-family="monospace" font-size="16">起步价格 / 福利</text>
+    <text x="0" y="140" fill="#78350f" font-size="28" font-weight="800">¥20 /月起</text>
+    <text x="0" y="192" fill="#6c685f" font-family="monospace" font-size="16">入门月流量 / 折算</text>
+    <text x="0" y="224" fill="#141413" font-size="24" font-weight="700">100 GB/月（¥0.20 /GB）</text>
+    <text x="0" y="276" fill="#6c685f" font-family="monospace" font-size="16">线路架构</text>
+    <text x="0" y="308" fill="#1c4e3a" font-size="22" font-weight="700">优化节点</text>
+    <rect x="0" y="344" width="210" height="40" fill="#141413"/>
+    <text x="105" y="370" text-anchor="middle" fill="#f6f3ec" font-family="monospace" font-size="16" font-weight="700">简单省心</text>
+  </g>
+
+  <g transform="translate(555,215)">
+    <text x="40" y="-22" fill="#6c685f" font-family="monospace" font-size="15" font-weight="700">晚高峰 20:30–22:30 延迟响应参考（越低越稳）</text>
+    <line x1="15" y1="225" x2="560" y2="225" stroke="#141413" stroke-width="2"/>
+    <line x1="15" y1="150" x2="560" y2="150" stroke="#d5cfc1" stroke-dasharray="5 5"/>
+    <line x1="15" y1="75" x2="560" y2="75" stroke="#d5cfc1" stroke-dasharray="5 5"/>
+    <rect x="40" y="30" width="78" height="195" fill="#78350f"/>
+      <text x="79" y="20" text-anchor="middle" fill="#141413" font-family="monospace" font-size="15" font-weight="700">42 ms</text>
+      <text x="79" y="252" text-anchor="middle" fill="#3b3936" font-family="sans-serif" font-size="15" font-weight="700">香港</text>
+      <rect x="175" y="48" width="78" height="177" fill="#141413"/>
+      <text x="214" y="38" text-anchor="middle" fill="#141413" font-family="monospace" font-size="15" font-weight="700">68 ms</text>
+      <text x="214" y="252" text-anchor="middle" fill="#3b3936" font-family="sans-serif" font-size="15" font-weight="700">日本</text>
+      <rect x="310" y="54" width="78" height="171" fill="#1c4e3a"/>
+      <text x="349" y="44" text-anchor="middle" fill="#141413" font-family="monospace" font-size="15" font-weight="700">77 ms</text>
+      <text x="349" y="252" text-anchor="middle" fill="#3b3936" font-family="sans-serif" font-size="15" font-weight="700">新加坡</text>
+      <rect x="445" y="115" width="78" height="110" fill="#6c685f"/>
+      <text x="484" y="105" text-anchor="middle" fill="#141413" font-family="monospace" font-size="15" font-weight="700">165 ms</text>
+      <text x="484" y="252" text-anchor="middle" fill="#3b3936" font-family="sans-serif" font-size="15" font-weight="700">美国</text>
+  </g>
+</svg>

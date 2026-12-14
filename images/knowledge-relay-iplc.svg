@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f6f3ec"/>
+  <rect x="44" y="44" width="1112" height="542" fill="#fffdf9" stroke="#141413" stroke-width="2.5"/>
+  <line x1="44" y1="118" x2="1156" y2="118" stroke="#141413" stroke-width="2"/>
+  <text x="84" y="90" fill="#1c4e3a" font-family="monospace" font-size="20" font-weight="700">TOPOLOGY 01 // 直连 · BGP中转 · IPLC/IEPL专线路径</text>
+  <g transform="translate(84,160)" font-family="sans-serif">
+    <text x="0" y="28" fill="#6c685f" font-size="18" font-weight="700">① 普通直连：本地 → 公网国际出口（晚高峰易拥塞）→ 海外节点</text>
+    <rect x="0" y="46" width="1032" height="62" fill="#f6f3ec" stroke="#d5cfc1"/>
+    <text x="24" y="84" fill="#3b3936" font-size="17">延迟波动大 · 成本最低 · 仅适合非高峰轻度浏览</text>
+
+    <text x="0" y="158" fill="#141413" font-size="18" font-weight="700">② BGP 多线中转：本地 → 国内三线入口 → 转发至海外落地</text>
+    <rect x="0" y="176" width="1032" height="62" fill="#ede8dc" stroke="#141413"/>
+    <text x="24" y="214" fill="#141413" font-size="17">电信/联通/移动均衡接入 · 性价比主力架构</text>
+
+    <text x="0" y="288" fill="#c9331a" font-size="18" font-weight="700">③ IPLC / IEPL 跨境专线：本地 → 国内入口 → 独立内网专线 → 海外落地</text>
+    <rect x="0" y="306" width="1032" height="68" fill="#e6f2ec" stroke="#1c4e3a" stroke-width="2"/>
+    <text x="24" y="347" fill="#1c4e3a" font-size="18" font-weight="700">绕开公网拥塞 · 极低抖动 · 晚高峰办公与 AI 工具首选</text>
+  </g>
+</svg>

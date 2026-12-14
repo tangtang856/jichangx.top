@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f6f3ec"/>
+  <rect x="44" y="44" width="1112" height="542" fill="#fffdf9" stroke="#141413" stroke-width="2.5"/>
+  <line x1="44" y1="118" x2="1156" y2="118" stroke="#141413" stroke-width="2"/>
+  <text x="84" y="90" fill="#1c4e3a" font-family="monospace" font-size="20" font-weight="700">RANKING LEDGER // 16 大精选品牌价格与流量对照</text>
+  <text x="84" y="198" fill="#141413" font-family="serif" font-size="42" font-weight="800">2027 机场排行横向对照与核验评分表</text>
+  <g transform="translate(84,245)" font-family="sans-serif">
+    <rect x="0" y="0" width="1032" height="50" fill="#ede8dc" stroke="#141413"/>
+    <text x="24" y="32" fill="#141413" font-size="17" font-weight="700">品牌名称</text>
+    <text x="340" y="32" fill="#141413" font-size="17" font-weight="700">线路类型</text>
+    <text x="640" y="32" fill="#141413" font-size="17" font-weight="700">起步价 / 月流量</text>
+    <text x="900" y="32" fill="#141413" font-size="17" font-weight="700">综合分</text>
+    <rect x="0" y="50" width="1032" height="74" fill="#fffdf9" stroke="#d5cfc1"/>
+    <text x="24" y="94" fill="#141413" font-size="19" font-weight="700">01 微风网络 Breezenet</text>
+    <text x="340" y="94" fill="#3b3936" font-size="17">IEPL / IPLC 专线</text>
+    <text x="640" y="94" fill="#3b3936" font-size="17">¥8/月起 · 200 GB/月</text>
+    <text x="900" y="94" fill="#c9331a" font-family="serif" font-size="24" font-weight="800">9.5</text>
+    <rect x="0" y="124" width="1032" height="74" fill="#fffdf9" stroke="#d5cfc1"/>
+    <text x="24" y="168" fill="#141413" font-size="19" font-weight="700">02 暮光网络</text>
+    <text x="340" y="168" fill="#3b3936" font-size="17">专线节点</text>
+    <text x="640" y="168" fill="#3b3936" font-size="17">¥20/月起 · 120 GB/月</text>
+    <text x="900" y="168" fill="#1c4e3a" font-family="serif" font-size="24" font-weight="800">9.3</text>
+    <rect x="0" y="198" width="1032" height="74" fill="#fffdf9" stroke="#d5cfc1"/>
+    <text x="24" y="242" fill="#141413" font-size="19" font-weight="700">03 飞猫云</text>
+    <text x="340" y="242" fill="#3b3936" font-size="17">IEPL/IPLC / 优质中转</text>
+    <text x="640" y="242" fill="#3b3936" font-size="17">¥7/月起 · 150 GB/月</text>
+    <text x="900" y="242" fill="#141413" font-family="serif" font-size="24" font-weight="800">9.3</text>
+  </g>
+</svg>

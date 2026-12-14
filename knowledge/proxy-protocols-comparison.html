@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shadowsocks、Trojan、VLESS 与 Hysteria2 协议有什么区别？ - 机场X指南</title>
+  <meta name="description" content="梳理 Shadowsocks、Trojan、VLESS 和 Hysteria2 四种常见机场节点协议的设计特点、传输方式与客户端支持度。">
+  <link rel="canonical" href="https://jichangx.top/knowledge/proxy-protocols-comparison.html">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="机场X指南">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Shadowsocks、Trojan、VLESS 与 Hysteria2 协议有什么区别？ - 机场X指南">
+  <meta property="og:description" content="梳理 Shadowsocks、Trojan、VLESS 和 Hysteria2 四种常见机场节点协议的设计特点、传输方式与客户端支持度。">
+  <meta property="og:url" content="https://jichangx.top/knowledge/proxy-protocols-comparison.html">
+  <meta property="og:image" content="https://jichangx.top/images/jichang-knowledge-protocols.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Shadowsocks、Trojan、VLESS 与 Hysteria2 协议有什么区别？","description":"梳理 Shadowsocks、Trojan、VLESS 和 Hysteria2 四种常见机场节点协议的设计特点、传输方式与客户端支持度。","image":"https://jichangx.top/images/jichang-knowledge-protocols.svg","datePublished":"2027-11-18","dateModified":"2027-12-03","author":{"@type":"Organization","name":"jichangx.top 编辑部","url":"https://jichangx.top/"}}</script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳至正文内容</a>
+
+  <header class="masthead">
+    <div class="edition-bar">
+      <div class="wrap edition-inner">
+        <span>2027 年 12 月刊 · JICHANGX.TOP · 核验更新 2027-12-14</span>
+        <div class="edition-links">
+          <a href="../archive/index.html">全站归档</a>
+          <a href="../tags/index.html">标签索引</a>
+          <a href="../about/index.html">关于编辑部</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap masthead-main">
+      <a href="../index.html" class="masthead-brand">
+        <img src="../images/favicon.svg" alt="" width="44" height="44">
+        <span>
+          <span class="masthead-title">机场X指南</span>
+          <span class="masthead-sub">机场推荐 · 节点排行 · 晚高峰测评 · 协议知识与教程</span>
+        </span>
+      </a>
+      <div class="masthead-actions">
+        <button type="button" class="contact-pill" data-open-contact>✉ 联络我们</button>
+        <a href="../search/index.html" class="search-pill">⌕ 站内检索</a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="section-strip" aria-label="展开栏目导航">☰</button>
+      </div>
+    </div>
+
+    <nav id="section-strip" class="section-strip" aria-label="主栏目导航">
+      <div class="wrap">
+        <ul class="section-nav">
+          <li><a href="../index.html">首页头版</a></li>
+          <li><a href="../recommend/index.html">机场推荐</a></li>
+          <li><a href="../ranking/index.html">机场排行</a></li>
+          <li><a href="../reviews/index.html">机场测评</a></li>
+          <li><a href="../knowledge/index.html" aria-current="page">知识库</a></li>
+          <li><a href="../tutorials/index.html">使用教程</a></li>
+          <li><a href="../blog/index.html">博客文章</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="wrap">
+    <nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><a href="index.html">知识库</a></li><li><span aria-current="page">Shadowsocks、Trojan、VLESS 与 Hysteria2 协议有什么区别？</span></li></ol></nav>
+
+      <div class="article-layout">
+        <article class="article-sheet">
+          <header class="article-sheet-head">
+            <a href="index.html" class="stamp stamp-red">知识库</a>
+            <h1>Shadowsocks、Trojan、VLESS 与 Hysteria2 协议有什么区别？</h1>
+            <p class="article-lead">梳理 Shadowsocks、Trojan、VLESS 和 Hysteria2 四种常见机场节点协议的设计特点、传输方式与客户端支持度。</p>
+            <div class="byline"><span>文 / jichangx.top 编辑部</span><span>发布 2027-11-18</span><span>更新 2027-12-03</span></div>
+          </header>
+          <figure class="article-figure">
+            <img src="../images/knowledge-protocols-radar.svg" alt="代理协议对比图" width="1200" height="630">
+            <figcaption>不同协议在传输层与弱网加速上的侧重点不同</figcaption>
+          </figure>
+          
+          <div class="prose">
+    <h2 id="sec-1">一、四种常见协议特点速览</h2>
+    <div class="table-wrap"><table><thead><tr><th>协议</th><th>底层传输</th><th>核心特点</th><th>适用场景</th></tr></thead><tbody>
+      <tr><td>Shadowsocks</td><td>TCP / UDP</td><td>轻量、客户端兼容性最广</td><td>搭配中转/专线的主力日常协议</td></tr>
+      <tr><td>Trojan</td><td>TLS over TCP</td><td>模拟标准 HTTPS 流量</td><td>多端通用、复杂网络环境</td></tr>
+      <tr><td>VLESS</td><td>TCP / XTLS</td><td>架构现代、性能优秀</td><td>新一代跨平台客户端</td></tr>
+      <tr><td>Hysteria2</td><td>QUIC / UDP</td><td>高丢包弱网吞吐优势明显</td><td>跨洋长距离或移动弱网</td></tr>
+    </tbody></table></div>
+    <h2 id="sec-2">二、选用建议</h2>
+    <p>若遇到 UDP 限速网络，优先切回 TCP/TLS 协议。排障步骤见 <a href="../tutorials/troubleshooting-slow-nodes.html">6 步故障排查教程</a>。</p></div>
+          
+          <div style="margin-top:1.75rem; padding-top:1.1rem; border-top:1px solid var(--rule);"><ul class="tag-list"><li><a href="../tags/index.html#tag-zhishiku" class="tag-chip">#知识库</a></li></ul></div>
+        
+        <section class="related-box" aria-label="相关阅读与站内推荐">
+          <h2><span>相关延伸阅读</span><a href="index.html" style="font-size:0.82rem; font-family:var(--font-mono);">返回本栏目列表 →</a></h2>
+          <ul class="related-list">
+            <li><a href="../ranking/index.html">2027 机场推荐 16 家完整排行榜</a></li>
+            <li><a href="../reviews/yinxingren.html">隐形人 IEPL 纯专线深度测评</a></li>
+            <li><a href="../tutorials/tutorial-01.html">多端客户端快速入门教程</a></li>
+            <li><a href="../blog/index.html">160 篇机场选购与协议专题博客</a></li>
+          </ul>
+        </section>
+
+        <nav class="prev-next-grid" aria-label="上下篇文章快速跳转">
+          <a href="relay-vs-iplc-explained.html" class="pn-card pn-prev">
+            <span class="pn-label">← 上一篇</span>
+            <span class="pn-title">中转线路与 IPLC/IEPL 专线有什么区别？一张图看懂机场节点架构</span>
+          </a>
+          <a href="relay-vs-iplc-explained.html" class="pn-card pn-next">
+            <span class="pn-label">下一篇 →</span>
+            <span class="pn-title">中转线路与 IPLC/IEPL 专线有什么区别？一张图看懂机场节点架构</span>
+          </a>
+        </nav>
+      </article>
+        <aside aria-label="文章目录与相关阅读">
+          <nav class="rail-note" aria-label="文章目录"><h2>本文目录</h2><ul><li><a href="#sec-1">一、四种协议速览</a></li><li><a href="#sec-2">二、选用建议</a></li></ul></nav>
+          <section class="rail-note">
+            <h2>编辑部推荐</h2>
+            <ul>
+              <li><a href="../recommend/jichang-tuijian-guide.html">2027 机场推荐入门指南 →</a></li>
+              <li><a href="../ranking/index.html">机场排行横向对照账本 →</a></li>
+              <li><a href="../tutorials/client-subscription-setup.html">多端客户端订阅配置教程 →</a></li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+  </main>
+
+  <footer class="ed-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <p class="footer-head">机场X指南 · jichangx.top</p>
+          <p style="margin:0; font-size:0.9rem; color:#d5cfc1; max-width:44ch;">面向普通读者的机场节点信息专刊。围绕「机场推荐」持续整理场景选型、晚高峰实测、线路协议知识与客户端教程，所有易变方案均标注来源与核验日期。</p>
+        </div>
+        <div>
+          <p class="footer-head">核心栏目</p>
+          <ul class="footer-list">
+            <li><a href="../recommend/index.html">机场推荐</a></li>
+            <li><a href="../ranking/index.html">机场排行</a></li>
+            <li><a href="../reviews/index.html">机场测评</a></li>
+            <li><a href="../knowledge/index.html">知识库</a></li>
+            <li><a href="../tutorials/index.html">使用教程</a></li>
+            <li><a href="../blog/index.html">博客文章</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-head">归档与站点</p>
+          <ul class="footer-list">
+            <li><a href="../search/index.html">站内搜索</a></li>
+            <li><a href="../archive/index.html">全站归档</a></li>
+            <li><a href="../tags/index.html">标签索引</a></li>
+            <li><a href="../about/index.html">关于我们</a></li>
+            <li><a href="../contact/index.html">联系我们</a></li>
+            <li><a href="../privacy/index.html">隐私说明</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 机场X指南 (jichangx.top). 保留所有权利。</span>
+        <span><a href="../sitemap.xml">sitemap.xml</a> · <a href="../robots.txt">robots.txt</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f6f3ec"/>
+  <rect x="44" y="44" width="1112" height="542" fill="#fffdf9" stroke="#141413" stroke-width="2.5"/>
+  <line x1="44" y1="118" x2="1156" y2="118" stroke="#141413" stroke-width="2"/>
+  <text x="84" y="90" fill="#1c4e3a" font-family="monospace" font-size="20" font-weight="700">KNOWLEDGE DIAGRAM // 线路与协议原理</text>
+  <text x="84" y="198" fill="#141413" font-family="serif" font-size="42" font-weight="800">客户端 → 中转/专线 → 落地节点传输图解</text>
+  <g transform="translate(96,290)" font-family="sans-serif">
+    <rect x="0" y="30" width="240" height="140" fill="#f6f3ec" stroke="#141413" stroke-width="2"/>
+    <text x="120" y="88" text-anchor="middle" fill="#141413" font-size="22" font-weight="700">本地客户端</text>
+    <text x="120" y="126" text-anchor="middle" fill="#6c685f" font-size="16">规则分流 / 订阅</text>
+    <line x1="255" y1="100" x2="375" y2="100" stroke="#c9331a" stroke-width="3.5"/>
+    <polygon points="375,92 392,100 375,108" fill="#c9331a"/>
+    <rect x="405" y="30" width="240" height="140" fill="#e6f2ec" stroke="#1c4e3a" stroke-width="2"/>
+    <text x="525" y="88" text-anchor="middle" fill="#1c4e3a" font-size="22" font-weight="700">入口中转 / 专线</text>
+    <text x="525" y="126" text-anchor="middle" fill="#3b3936" font-size="16">BGP / IEPL 隧道</text>
+    <line x1="660" y1="100" x2="780" y2="100" stroke="#141413" stroke-width="3.5"/>
+    <polygon points="780,92 797,100 780,108" fill="#141413"/>
+    <rect x="810" y="30" width="210" height="140" fill="#f6f3ec" stroke="#141413" stroke-width="2"/>
+    <text x="915" y="88" text-anchor="middle" fill="#141413" font-size="22" font-weight="700">落地出口节点</text>
+    <text x="915" y="126" text-anchor="middle" fill="#6c685f" font-size="16">香港 / 日本 / 新加坡</text>
+  </g>
+</svg>

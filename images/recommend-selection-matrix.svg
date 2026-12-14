@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f6f3ec"/>
+  <rect x="44" y="44" width="1112" height="542" fill="#fffdf9" stroke="#141413" stroke-width="2.5"/>
+  <text x="84" y="96" fill="#c9331a" font-family="monospace" font-size="19" font-weight="700">SCENARIO MATRIX // 2027 机场推荐四象限</text>
+  <line x1="44" y1="118" x2="1156" y2="118" stroke="#141413" stroke-width="2"/>
+  <line x1="600" y1="145" x2="600" y2="555" stroke="#141413" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <line x1="84" y1="350" x2="1116" y2="350" stroke="#141413" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <g font-family="sans-serif">
+    <rect x="96" y="160" width="470" height="168" fill="#fbeae6" stroke="#c9331a"/>
+    <text x="120" y="205" fill="#c9331a" font-size="22" font-weight="800">象限 A · 10元内高性价比大流量</text>
+    <text x="120" y="246" fill="#141413" font-size="18">微风网络 ¥8/200GB · 飞猫云 ¥7/150GB</text>
+    <text x="120" y="282" fill="#6c685f" font-size="16">学生党 / 新手入门 / 日常高清视频</text>
+
+    <rect x="634" y="160" width="470" height="168" fill="#e6f2ec" stroke="#1c4e3a"/>
+    <text x="658" y="205" fill="#1c4e3a" font-size="22" font-weight="800">象限 B · IEPL / IPLC 旗舰纯专线</text>
+    <text x="658" y="246" fill="#141413" font-size="18">隐形人 9.6分 · 闪跃 FlashLeap 9.4分</text>
+    <text x="658" y="282" fill="#6c685f" font-size="16">跨境办公 / AI 工具 / 晚高峰零丢包</text>
+
+    <rect x="96" y="372" width="470" height="168" fill="#ede8dc" stroke="#141413"/>
+    <text x="120" y="417" fill="#141413" font-size="22" font-weight="800">象限 C · 轻度备用 / 不限时</text>
+    <text x="120" y="458" fill="#141413" font-size="18">飞V ¥4.9起 · 萤火虫 ¥8/60GB</text>
+    <text x="120" y="494" fill="#6c685f" font-size="16">低频查资料 / 第二备用应急线路</text>
+
+    <rect x="634" y="372" width="470" height="168" fill="#f6f3ec" stroke="#141413"/>
+    <text x="658" y="417" fill="#141413" font-size="22" font-weight="800">象限 D · 不限流量 / 省心客户端</text>
+    <text x="658" y="458" fill="#141413" font-size="18">跳跳鱼(不限流永久6折) · 浪网 WaveNet</text>
+    <text x="658" y="494" fill="#6c685f" font-size="16">高码率下载 / 单设备重度影音</text>
+  </g>
+</svg>

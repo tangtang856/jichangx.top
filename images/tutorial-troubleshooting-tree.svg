@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f6f3ec"/>
+  <rect x="44" y="44" width="1112" height="542" fill="#fffdf9" stroke="#141413" stroke-width="2.5"/>
+  <line x1="44" y1="118" x2="1156" y2="118" stroke="#141413" stroke-width="2"/>
+  <text x="84" y="90" fill="#c9331a" font-family="monospace" font-size="20" font-weight="700">DIAGNOSTICS // 节点超时与晚高峰卡顿 6 步排障路径</text>
+  <g transform="translate(84,160)" font-family="sans-serif">
+    <rect x="0" y="0" width="320" height="165" fill="#f6f3ec" stroke="#141413"/><text x="20" y="42" fill="#c9331a" font-family="serif" font-size="26" font-weight="800">01</text><text x="20" y="84" fill="#141413" font-size="20" font-weight="700">检查本地基础网络</text><text x="20" y="122" fill="#6c685f" font-size="15">关代理确认国内站点畅通</text>
+    <rect x="356" y="0" width="320" height="165" fill="#f6f3ec" stroke="#141413"/><text x="376" y="42" fill="#c9331a" font-family="serif" font-size="26" font-weight="800">02</text><text x="376" y="84" fill="#141413" font-size="20" font-weight="700">校准系统时间</text><text x="376" y="122" fill="#6c685f" font-size="15">同步时间避免 TLS 拒连</text>
+    <rect x="712" y="0" width="320" height="165" fill="#f6f3ec" stroke="#141413"/><text x="732" y="42" fill="#c9331a" font-family="serif" font-size="26" font-weight="800">03</text><text x="732" y="84" fill="#141413" font-size="20" font-weight="700">刷新订阅核对余量</text><text x="732" y="122" fill="#6c685f" font-size="15">拉取最新入口与套餐状态</text>
+
+    <rect x="0" y="200" width="320" height="165" fill="#e6f2ec" stroke="#1c4e3a"/><text x="20" y="242" fill="#1c4e3a" font-family="serif" font-size="26" font-weight="800">04</text><text x="20" y="284" fill="#141413" font-size="20" font-weight="700">切换地区与协议</text><text x="20" y="322" fill="#3b3936" font-size="15">UDP 限速时改用 TCP/TLS</text>
+    <rect x="356" y="200" width="320" height="165" fill="#e6f2ec" stroke="#1c4e3a"/><text x="376" y="242" fill="#1c4e3a" font-family="serif" font-size="26" font-weight="800">05</text><text x="376" y="284" fill="#141413" font-size="20" font-weight="700">排查多代理冲突</text><text x="376" y="322" fill="#3b3936" font-size="15">只留一个主力客户端接管</text>
+    <rect x="712" y="200" width="320" height="165" fill="#e6f2ec" stroke="#1c4e3a"/><text x="732" y="242" fill="#1c4e3a" font-family="serif" font-size="26" font-weight="800">06</text><text x="732" y="284" fill="#141413" font-size="20" font-weight="700">启用中转或备用线</text><text x="732" y="322" fill="#3b3936" font-size="15">应对晚高峰公网出口拥塞</text>
+  </g>
+</svg>

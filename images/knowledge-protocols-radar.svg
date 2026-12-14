@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f6f3ec"/>
+  <rect x="44" y="44" width="1112" height="542" fill="#fffdf9" stroke="#141413" stroke-width="2.5"/>
+  <line x1="44" y1="118" x2="1156" y2="118" stroke="#141413" stroke-width="2"/>
+  <text x="84" y="90" fill="#c9331a" font-family="monospace" font-size="20" font-weight="700">PROTOCOLS 02 // 四大主流加密传输协议特性矩阵</text>
+  <g transform="translate(84,158)" font-family="sans-serif">
+    <rect x="0" y="0" width="496" height="175" fill="#f6f3ec" stroke="#141413" stroke-width="1.5"/>
+    <text x="24" y="46" fill="#141413" font-family="monospace" font-size="22" font-weight="800">01 Shadowsocks (SS / 2022)</text>
+    <text x="24" y="88" fill="#3b3936" font-size="17">传输层：TCP / UDP · 极轻量低开销</text>
+    <text x="24" y="128" fill="#1c4e3a" font-size="16" font-weight="700">优势：全平台客户端兼容性最广，搭配专线稳健</text>
+
+    <rect x="536" y="0" width="496" height="175" fill="#fbeae6" stroke="#c9331a" stroke-width="1.5"/>
+    <text x="560" y="46" fill="#c9331a" font-family="monospace" font-size="22" font-weight="800">02 Trojan (TLS)</text>
+    <text x="560" y="88" fill="#3b3936" font-size="17">传输层：TLS over TCP · 模拟标准 HTTPS</text>
+    <text x="560" y="128" fill="#141413" font-size="16" font-weight="700">优势：抗干扰成熟，公司内网与复杂环境稳健</text>
+
+    <rect x="0" y="205" width="496" height="175" fill="#e6f2ec" stroke="#1c4e3a" stroke-width="1.5"/>
+    <text x="24" y="251" fill="#1c4e3a" font-family="monospace" font-size="22" font-weight="800">03 VLESS (Reality)</text>
+    <text x="24" y="293" fill="#3b3936" font-size="17">传输层：TCP / XTLS · 现代架构</text>
+    <text x="24" y="333" fill="#141413" font-size="16" font-weight="700">优势：伪装隐蔽性强，新一代内核主力协议</text>
+
+    <rect x="536" y="205" width="496" height="175" fill="#ede8dc" stroke="#141413" stroke-width="1.5"/>
+    <text x="560" y="251" fill="#141413" font-family="monospace" font-size="22" font-weight="800">04 Hysteria2 (Hy2)</text>
+    <text x="560" y="293" fill="#3b3936" font-size="17">传输层：QUIC / UDP · 激进拥塞控制</text>
+    <text x="560" y="333" fill="#c9331a" font-size="16" font-weight="700">优势：高丢包弱网与跨洋吞吐提速极为明显</text>
+  </g>
+</svg>

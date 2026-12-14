@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f6f3ec"/>
+  <rect x="44" y="44" width="1112" height="542" fill="#fffdf9" stroke="#141413" stroke-width="2.5"/>
+  <line x1="44" y1="118" x2="1156" y2="118" stroke="#141413" stroke-width="2"/>
+  <text x="84" y="90" fill="#c9331a" font-family="monospace" font-size="20" font-weight="700">BENCHMARK REPORT // 晚高峰实测记录</text>
+  <text x="84" y="198" fill="#141413" font-family="serif" font-size="42" font-weight="800">多地区节点延迟与吞吐稳定性观测</text>
+  <g transform="translate(110,255)" font-family="sans-serif">
+    <line x1="0" y1="225" x2="960" y2="225" stroke="#141413" stroke-width="2"/>
+    <line x1="0" y1="150" x2="960" y2="150" stroke="#d5cfc1" stroke-dasharray="6 6"/>
+    <line x1="0" y1="75" x2="960" y2="75" stroke="#d5cfc1" stroke-dasharray="6 6"/>
+    <rect x="70" y="58" width="96" height="167" fill="#c9331a" stroke="#141413"/>
+    <rect x="255" y="84" width="96" height="141" fill="#141413"/>
+    <rect x="440" y="48" width="96" height="177" fill="#1c4e3a" stroke="#141413"/>
+    <rect x="625" y="108" width="96" height="117" fill="#6c685f"/>
+    <rect x="810" y="90" width="96" height="135" fill="#141413"/>
+    <text x="118" y="258" text-anchor="middle" fill="#141413" font-size="18" font-weight="700">香港</text>
+    <text x="303" y="258" text-anchor="middle" fill="#141413" font-size="18" font-weight="700">日本</text>
+    <text x="488" y="258" text-anchor="middle" fill="#141413" font-size="18" font-weight="700">新加坡</text>
+    <text x="673" y="258" text-anchor="middle" fill="#141413" font-size="18" font-weight="700">美国</text>
+    <text x="858" y="258" text-anchor="middle" fill="#141413" font-size="18" font-weight="700">台湾</text>
+  </g>
+</svg>
